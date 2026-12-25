@@ -90,15 +90,19 @@ I enjoy connecting technical solutions with real business needs — from extract
 
 ### Development Tools
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/metabase.svg"
-       alt="Metabase"
-       width="48"
-       height="48"
-       style="object-fit:contain;" />
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,js,python,mysql" alt="Development Tools" />
-  <p align="left">
-  
+<p align="Left">
+  <picture>
+    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/metabase.svg"
+         alt="Metabase"
+         title="Metabase"
+         width="48"
+         height="48" />
+  </picture>
+  <picture>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,js,python,mysql"
+       alt="Development Tools"
+       title="Development Tools" />
+  </picture>  
 </p>
 
 ---
