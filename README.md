@@ -97,8 +97,19 @@ I enjoy connecting technical solutions with real business needs — from extract
          title="Metabase"
          width="48"
          height="48" />
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/tableau/default.svg"
+  alt="Tableau"
+         title="Tableau"
+         width="48"
+         height="48" />
   </picture>
   <picture>
+    <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/microsoft-power-bi/default.svg"
+  alt="Power BI"
+         title="Power BI"
+         width="48"
+         height="48" />
+  </picture>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,js,python,mysql"
        alt="Development Tools"
        title="Development Tools" />
